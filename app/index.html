@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EnterpriseMind｜營運總覽</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/ui.js"></script>
+<link rel="stylesheet" href="/chat.css">
+<script defer src="/chat.js"></script>
+</head>
+<body>
+<a class="skip" href="#view">跳到主要內容</a>
+<header>
+  <span class="brand"><i aria-hidden="true" class="mark"></i>EnterpriseMind</span>
+  <nav aria-label="主要功能">
+    <button data-page="dashboard">營運總覽</button>
+    <button data-page="stock">補貨作業</button>
+    <button data-page="docs">文件查閱</button>
+  </nav>
+  <div class="row"><button id="theme">切換夜間模式</button>
+  <button id="openChat" aria-controls="assistant" aria-expanded="false">文件與數據助理</button></div>
+</header>
+<main id="view" tabindex="-1">
+  <div class="row top">
+    <div><small>智匯精密科技　 /　 模擬資料</small><h1 id="title"></h1></div>
+    <div class="row"><small id="period"></small><button id="reload">重新整理</button></div>
+  </div>
+  <div id="status" role="status"></div>
+  <div id="content"></div>
+</main>
+<dialog id="assistant" aria-labelledby="chatTitle">
+  <div class="chatTop">
+    <div class="row"><h2 id="chatTitle">文件與數據助理</h2><button id="closeChat">關閉</button></div>
+    <div class="row"><small id="modelState" role="status">正在確認本機模型…</small>
+      <button id="checkModel">重新連線</button></div>
+    <label for="sourceDoc">查詢範圍</label><select id="sourceDoc"></select>
+    <div class="threads"><select id="threads" aria-label="本頁對話紀錄"></select>
+      <button id="newChat">新增對話</button></div>
+  </div>
+  <div id="transcript" tabindex="0" aria-label="對話內容"></div>
+  <form id="composer">
+    <details id="taskLog" hidden><summary>補貨任務紀錄</summary><div id="taskEvents"></div></details>
+    <div id="notice" role="status"></div>
+    <textarea id="question" maxlength="500" rows="2" aria-label="詢問文件內容" placeholder="輸入你的問題…" required></textarea>
+    <div class="row"><small>重新整理會清除對話</small><button type="submit" id="sendChat">送出</button>
+      <button type="button" id="stopChat" hidden>停止生成</button></div>
+  </form>
+</dialog>
+</body>
+</html>

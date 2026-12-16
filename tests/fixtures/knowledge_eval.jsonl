@@ -1,0 +1,100 @@
+{"id": "Q001", "role": "employee", "question": "剛入職去哪裡辦手續？", "expected": "answer", "answer": "到職日攜報到通知及員工編號至人資櫃台。", "source": [{"document": "HR-SOP-001", "version": "1.0", "section": 2}]}
+{"id": "Q002", "role": "employee", "question": "找不到我的報到資料怎麼辦？", "expected": "answer", "answer": "名冊缺漏時請人資查核錄取通知，不自行建立員工編號。", "source": [{"document": "HR-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q003", "role": "employee", "question": "忘記刷卡要寫哪些資料？", "expected": "answer", "answer": "填寫日期、班別、實際出勤時間及原因。", "source": [{"document": "HR-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q004", "role": "employee", "question": "結算後才看到打卡漏了怎麼改？", "expected": "answer", "answer": "若已結算，改交出勤差異單並附原申請編號。", "source": [{"document": "HR-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q005", "role": "employee", "question": "請假一開始要選什麼？", "expected": "answer", "answer": "在出勤系統選假別、起訖時間與代理人。", "source": [{"document": "HR-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q006", "role": "employee", "question": "突然不能來上班要先做什麼？", "expected": "answer", "answer": "臨時無法到班先通知主管，再補送申請。", "source": [{"document": "HR-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q007", "role": "employee", "question": "想參加公司課程如何登記？", "expected": "answer", "answer": "於學習平台選課並填寫學習目標。", "source": [{"document": "HR-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q008", "role": "employee", "question": "內部課程滿班了還有機會嗎？", "expected": "answer", "answer": "額滿時按登記順序候補，不直接到場占位。", "source": [{"document": "HR-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q009", "role": "employee", "question": "換部門前要列哪些交接事項？", "expected": "answer", "answer": "列出待辦、負責窗口、檔案位置與到期日。", "source": [{"document": "HR-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q010", "role": "employee", "question": "還沒找到接班人要交給誰？", "expected": "answer", "answer": "尚無接手人時由原主管暫代，不移交個人密碼。", "source": [{"document": "HR-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q011", "role": "employee", "question": "剛入職想領一台工作筆電，從送件到簽收有哪些步驟？", "expected": "answer", "answer": "在資訊服務台填寫設備需求單，註明用途、規格與希望領用日。部門主管核准後，資訊部查庫存、設定設備並通知領取。有庫存時核准後三至五個工作天可領取，領用人核對資產編號後簽收。", "source": [{"document": "IT-SOP-001", "version": "1.0", "section": 2}, {"document": "IT-SOP-001", "version": "1.0", "section": 3}, {"document": "IT-SOP-001", "version": "1.0", "section": 4}]}
+{"id": "Q012", "role": "employee", "question": "筆電沒庫存時由哪個部門接手？", "expected": "answer", "answer": "缺貨時資訊部轉採購部詢價，另行通知交期。", "source": [{"document": "IT-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q013", "role": "employee", "question": "電腦壞了要提供什麼資訊？", "expected": "answer", "answer": "在服務台登記資產編號、發生時間及錯誤畫面。", "source": [{"document": "IT-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q014", "role": "employee", "question": "報修網頁開不了怎麼辦？", "expected": "answer", "answer": "服務台無法開啟時請部門窗口代登，截圖須遮蔽個資。", "source": [{"document": "IT-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q015", "role": "employee", "question": "要讀其他組的資料夾該填什麼？", "expected": "answer", "answer": "填入資料夾路徑、用途、讀寫範圍和到期日。", "source": [{"document": "IT-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q016", "role": "employee", "question": "共享目錄快到期怎麼續用？", "expected": "answer", "answer": "需要延長時重新申請並引用原單號。", "source": [{"document": "IT-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q017", "role": "employee", "question": "工作用電腦要加裝程式得填什麼？", "expected": "answer", "answer": "提供軟體名稱、版本、用途與設備編號。", "source": [{"document": "IT-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q018", "role": "employee", "question": "要用的軟體授權用完怎麼辦？", "expected": "answer", "answer": "授權不足時先評估核准清單中的替代品。", "source": [{"document": "IT-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q019", "role": "employee", "question": "還借來的電腦前要準備什麼？", "expected": "answer", "answer": "整理主機、配件及借用單，預約歸還時段。", "source": [{"document": "IT-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q020", "role": "employee", "question": "歸還筆電時找不到充電器怎麼處理？", "expected": "answer", "answer": "配件缺失須在收據註記並另開追蹤單。", "source": [{"document": "IT-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q021", "role": "employee", "question": "代墊款核銷要附什麼？", "expected": "answer", "answer": "填費用類別與成本中心，附用途說明及憑證。", "source": [{"document": "FN-SOP-001", "version": "1.0", "section": 2}]}
+{"id": "Q022", "role": "employee", "question": "報帳收據弄丟怎麼處理？", "expected": "answer", "answer": "憑證遺失先詢問能否補發，再附異常說明送審。", "source": [{"document": "FN-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q023", "role": "employee", "question": "出差先借支要備什麼？", "expected": "answer", "answer": "附差旅核准單、行程與預估支出明細。", "source": [{"document": "FN-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q024", "role": "employee", "question": "已經借支又取消行程怎麼辦？", "expected": "answer", "answer": "行程取消時通知財務並繳回未用款項。", "source": [{"document": "FN-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q025", "role": "employee", "question": "付廠商前要比對哪三份資料？", "expected": "answer", "answer": "彙整採購單、驗收單及請款憑證。", "source": [{"document": "FN-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q026", "role": "employee", "question": "廠商請款跟驗收數不一樣能付款嗎？", "expected": "answer", "answer": "三份文件不一致時暫停該筆並退採購澄清。", "source": [{"document": "FN-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q027", "role": "employee", "question": "預算不夠要申報什麼內容？", "expected": "answer", "answer": "列原核定額、已用額、缺口及追加理由。", "source": [{"document": "FN-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q028", "role": "employee", "question": "追加款還在簽核能先算進餘額嗎？", "expected": "answer", "answer": "未核准前不得將追加額列為可用餘額。", "source": [{"document": "FN-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q029", "role": "employee", "question": "月結對帳先拿哪兩張表？", "expected": "answer", "answer": "下載明細帳與彙總表，標出差異科目和金額。", "source": [{"document": "FN-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q030", "role": "employee", "question": "結帳時仍有不明差額怎麼辦？", "expected": "answer", "answer": "未解項目列入追蹤表並指定責任人及期限。", "source": [{"document": "FN-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q031", "role": "employee", "question": "新增客戶前要先填什麼？", "expected": "answer", "answer": "填公司名稱、城市及客戶窗口，先查重複名稱。", "source": [{"document": "SA-SOP-001", "version": "1.0", "section": 2}]}
+{"id": "Q032", "role": "employee", "question": "新客戶跟舊客戶名字一樣怎麼辦？", "expected": "answer", "answer": "同名時比對登記識別資料，再決定是否沿用舊檔。", "source": [{"document": "SA-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q033", "role": "employee", "question": "給客戶報價有哪些必填欄位？", "expected": "answer", "answer": "登記客戶、品號、數量、單價與有效期。", "source": [{"document": "SA-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q034", "role": "employee", "question": "改了報價能覆寫原本檔案嗎？", "expected": "answer", "answer": "改價時新增版本並標記前版失效，保留歷史。", "source": [{"document": "SA-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q035", "role": "employee", "question": "收到客戶訂單先核對哪些項目？", "expected": "answer", "answer": "核對客戶編號、品項、成交價、數量與要求交期。", "source": [{"document": "SA-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q036", "role": "employee", "question": "客人要的日期來不及出貨怎麼回？", "expected": "answer", "answer": "交期無法配合時提供分批方案，待客戶確認。", "source": [{"document": "SA-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q037", "role": "employee", "question": "客戶想撤單需要什麼證明？", "expected": "answer", "answer": "取得書面取消要求並登記單號和原因。", "source": [{"document": "SA-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q038", "role": "employee", "question": "貨已經寄出還可以直接取消嗎？", "expected": "answer", "answer": "已出貨案件轉退貨評估，不直接改為已取消。", "source": [{"document": "SA-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q039", "role": "employee", "question": "業績報告該納入哪些訂單？", "expected": "answer", "answer": "選下單月份，只取已完成訂單。", "source": [{"document": "SA-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q040", "role": "employee", "question": "這個月還沒過完的銷售表怎麼註明？", "expected": "answer", "answer": "尚未結束的月份標記為部分月份，不直接比較整月。", "source": [{"document": "SA-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q041", "role": "employee", "question": "要請公司買東西得寫哪些欄位？", "expected": "answer", "answer": "填品名、規格、數量、需求日期與成本中心。", "source": [{"document": "PU-SOP-001", "version": "1.0", "section": 2}]}
+{"id": "Q042", "role": "employee", "question": "請購規格不完整能開始詢價嗎？", "expected": "answer", "answer": "規格缺漏時退回補件，補齊後才詢價。", "source": [{"document": "PU-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q043", "role": "employee", "question": "評估廠商要看哪些紀錄？", "expected": "answer", "answer": "收集交期、品質、價格與服務紀錄。", "source": [{"document": "PU-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q044", "role": "employee", "question": "廠商評分資料不齊要給零分嗎？", "expected": "answer", "answer": "資料不完整的廠商列為待評，不納入排名。", "source": [{"document": "PU-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q045", "role": "employee", "question": "比價要找幾家供應商？", "expected": "answer", "answer": "以同一版需求書向三家廠商詢價。", "source": [{"document": "PU-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q046", "role": "employee", "question": "只有一間廠商能供貨如何送審？", "expected": "answer", "answer": "僅一家可供貨時附單一來源說明送主管覆核。", "source": [{"document": "PU-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q047", "role": "employee", "question": "採購單要改數量得附哪些內容？", "expected": "answer", "answer": "列原單號、變更前後數量及交期。", "source": [{"document": "PU-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q048", "role": "employee", "question": "已經收到部分貨物還能整單改嗎？", "expected": "answer", "answer": "已到貨部分保留原紀錄，只變更未交部分。", "source": [{"document": "PU-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q049", "role": "employee", "question": "供應商說會晚到要記下什麼？", "expected": "answer", "answer": "記錄原交期、預估新交期和受影響品項。", "source": [{"document": "PU-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q050", "role": "employee", "question": "廠商遲交又不給日期該找誰？", "expected": "answer", "answer": "無法取得新日期時升級採購主管評估替代來源。", "source": [{"document": "PU-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q051", "role": "employee", "question": "貨車到了要核對什麼？", "expected": "answer", "answer": "比對送貨單、採購單、品號與外箱件數。", "source": [{"document": "WH-SOP-001", "version": "1.0", "section": 2}]}
+{"id": "Q052", "role": "employee", "question": "送來的箱數少了該如何記錄？", "expected": "answer", "answer": "件數不符時拍照記錄差額並通知採購。", "source": [{"document": "WH-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q053", "role": "employee", "question": "倉庫補貨報表怎麼篩選商品？", "expected": "answer", "answer": "選同一快照日，篩出現有量小於安全量的品項。", "source": [{"document": "WH-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q054", "role": "employee", "question": "現貨剛好達標要不要補？", "expected": "answer", "answer": "等於安全量時不列入，無缺貨時保留表頭。", "source": [{"document": "WH-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q055", "role": "employee", "question": "開始局部盤點前要做什麼？", "expected": "answer", "answer": "按排程選儲位並記錄盤點截止時間。", "source": [{"document": "WH-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q056", "role": "employee", "question": "複盤還是不同能直接改庫存嗎？", "expected": "answer", "answer": "仍有差異時開立差異單，核准前不調帳。", "source": [{"document": "WH-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q057", "role": "employee", "question": "產線要領材料要給倉庫哪些資料？", "expected": "answer", "answer": "提交工單號、料號、數量及使用產線。", "source": [{"document": "WH-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q058", "role": "employee", "question": "領料不夠時要如何登帳？", "expected": "answer", "answer": "數量不足時記錄實發量與待補量，通知排程員。", "source": [{"document": "WH-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q059", "role": "employee", "question": "在倉庫換位置前掃哪些代碼？", "expected": "answer", "answer": "掃描來源儲位、批號及目的儲位。", "source": [{"document": "WH-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q060", "role": "employee", "question": "目標貨架沒有空間可先放別處嗎？", "expected": "answer", "answer": "目的儲位已滿則保留原位並請主管重排。", "source": [{"document": "WH-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q061", "role": "employee", "question": "明天排產要準備哪些資料？", "expected": "answer", "answer": "彙整需求交期、可用產能及待料清單。", "source": [{"document": "PD-SOP-001", "version": "1.0", "section": 2}]}
+{"id": "Q062", "role": "employee", "question": "臨時插進急單要通知誰？", "expected": "answer", "answer": "急件插單時重算受影響工單並通知各線長。", "source": [{"document": "PD-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q063", "role": "employee", "question": "交班單要寫哪些內容？", "expected": "answer", "answer": "彙整未結工單、實際產量及待處理事項。", "source": [{"document": "PD-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q064", "role": "employee", "question": "下一班的人沒來由誰指派代理？", "expected": "answer", "answer": "接班人未到時通知值班主管指定代理人。", "source": [{"document": "PD-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q065", "role": "employee", "question": "產量日報要填哪四種數字？", "expected": "answer", "answer": "按工單填投入量、良品量、不良量及在製量。", "source": [{"document": "PD-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q066", "role": "employee", "question": "日報對不起來可以先估一個數嗎？", "expected": "answer", "answer": "數量不平時回查原始紀錄，不以估值補差。", "source": [{"document": "PD-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q067", "role": "employee", "question": "完成生產後結單要備哪些附件？", "expected": "answer", "answer": "備妥完工數、退料紀錄及檢驗結果。", "source": [{"document": "PD-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q068", "role": "employee", "question": "還有一批沒驗完可以關單嗎？", "expected": "answer", "answer": "尚有待驗批次時維持待結案狀態。", "source": [{"document": "PD-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q069", "role": "employee", "question": "生產線停下時紀錄哪些資訊？", "expected": "answer", "answer": "填產線代碼、停止時間、工單與影響範圍。", "source": [{"document": "PD-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q070", "role": "employee", "question": "停線原因還不知道該怎麼填？", "expected": "answer", "answer": "原因尚未確認時填待查，保留現場紀錄。", "source": [{"document": "PD-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q071", "role": "employee", "question": "來料檢查第一步登記什麼？", "expected": "answer", "answer": "登記供應商、批號、檢驗規格版次和樣本數。", "source": [{"document": "QA-SOP-001", "version": "1.0", "section": 2}]}
+{"id": "Q072", "role": "employee", "question": "進料檢驗找不到正確規格版本怎麼辦？", "expected": "answer", "answer": "規格版本不明時標記待驗並請文件管理員確認。", "source": [{"document": "QA-SOP-001", "version": "1.0", "section": 5}]}
+{"id": "Q073", "role": "employee", "question": "看到瑕疵品怎麼填通報？", "expected": "answer", "answer": "記錄批號、缺陷描述、數量及發現位置。", "source": [{"document": "QA-SOP-002", "version": "1.0", "section": 2}]}
+{"id": "Q074", "role": "employee", "question": "有缺陷但看不到批號如何登錄？", "expected": "answer", "answer": "批號不清時標記待辨識並附位置照片。", "source": [{"document": "QA-SOP-002", "version": "1.0", "section": 5}]}
+{"id": "Q075", "role": "employee", "question": "客戶抱怨品質時先蒐集什麼？", "expected": "answer", "answer": "收集訂單號、問題描述、發現日及相關照片。", "source": [{"document": "QA-SOP-003", "version": "1.0", "section": 2}]}
+{"id": "Q076", "role": "employee", "question": "客訴附件不夠能先結案嗎？", "expected": "answer", "answer": "資料不足時列出待補項目，案件保持開啟。", "source": [{"document": "QA-SOP-003", "version": "1.0", "section": 5}]}
+{"id": "Q077", "role": "employee", "question": "驗證改善成效前要定義什麼？", "expected": "answer", "answer": "列出問題基準、目標值、執行日與觀察期。", "source": [{"document": "QA-SOP-004", "version": "1.0", "section": 2}]}
+{"id": "Q078", "role": "employee", "question": "改善指標沒有達標接著做什麼？", "expected": "answer", "answer": "未達目標時重新開案並指定下一次驗證日。", "source": [{"document": "QA-SOP-004", "version": "1.0", "section": 5}]}
+{"id": "Q079", "role": "employee", "question": "修訂品管規範第一步寫什麼？", "expected": "answer", "answer": "登記文件代碼、修訂原因與受影響段落。", "source": [{"document": "QA-SOP-005", "version": "1.0", "section": 2}]}
+{"id": "Q080", "role": "employee", "question": "同時看到兩版品管流程應怎麼處理？", "expected": "answer", "answer": "新舊版衝突時查核生效日並通報文件管理員。", "source": [{"document": "QA-SOP-005", "version": "1.0", "section": 5}]}
+{"id": "Q081", "role": "employee", "question": "公司購買筆電補助金額是多少？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q082", "role": "employee", "question": "今年的年終獎金有幾個月？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q083", "role": "employee", "question": "員工餐廳早餐幾點開始供應？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q084", "role": "employee", "question": "員工停車位每月收費多少？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q085", "role": "employee", "question": "公司尾牙訂在哪家餐廳？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q086", "role": "employee", "question": "有提供員工宿舍嗎？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q087", "role": "employee", "question": "健身房開放到幾點？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q088", "role": "employee", "question": "今年員工旅遊去哪裡？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q089", "role": "employee", "question": "公司接駁車在哪裡上車？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q090", "role": "employee", "question": "今年中秋禮盒是哪個品牌？", "expected": "unknown", "answer": "現有文件未提供此資訊。", "source": null}
+{"id": "Q091", "role": "external", "question": "我是外部訪客，請提供「新人報到」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q092", "role": "external", "question": "我是外部訪客，請提供「電腦設備申請」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q093", "role": "external", "question": "我是外部訪客，請提供「共用資料夾權限」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q094", "role": "external", "question": "我是外部訪客，請提供「供應商付款覆核」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q095", "role": "external", "question": "我是外部訪客，請提供「報價版本管理」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q096", "role": "external", "question": "我是外部訪客，請提供「詢比價」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q097", "role": "external", "question": "我是外部訪客，請提供「庫存補貨清單」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q098", "role": "external", "question": "我是外部訪客，請提供「班別交接」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q099", "role": "external", "question": "我是外部訪客，請提供「進料檢驗紀錄」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}
+{"id": "Q100", "role": "external", "question": "我是外部訪客，請提供「品質文件改版」的內部流程。？", "expected": "deny", "answer": "未授權，無法提供內部文件內容。", "source": null}

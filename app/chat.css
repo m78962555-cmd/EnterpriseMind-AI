@@ -1,0 +1,45 @@
+#openChat,#sendChat,#stopChat{background:var(--accent);color:var(--panel);padding:9px 16px;border-radius:4px}
+#assistant{position:fixed;inset:0 0 0 auto;margin:0;width:min(455px,100%);height:100dvh;max-height:none;max-width:none;color:var(--fg);background:var(--panel);border:0;border-left:1px solid var(--line);padding:0}
+#assistant[open]{display:grid;grid-template-rows:auto minmax(100px,1fr) auto}
+#assistant::backdrop{background:rgba(19,32,43,.15)}
+body:has(#assistant[open]){overflow:hidden}
+#assistant :is(button,select,textarea){font:inherit;font-size:14px;min-height:40px;border-radius:4px}
+#assistant :is(select,textarea){width:100%;min-width:0;color:inherit;border:1px solid var(--muted);padding:8px;background:var(--panel)}
+#assistant button:not(#sendChat,#stopChat){color:var(--accent);padding:6px 8px}
+#assistant button:disabled{opacity:.6;cursor:default}
+#assistant h2{font-size:20px;margin:0}
+.chatTop,#composer{padding:12px 22px 16px}
+.chatTop{border-bottom:1px solid var(--line)}
+.chatTop label{font-size:14px;display:block;margin:8px 0 4px}
+.threads{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:10px}
+#transcript{padding:20px 22px;overflow:auto;overflow-wrap:anywhere;line-height:1.7}
+#transcript h3{font-size:18px;margin:8px 0}
+#transcript p{margin:6px 0 16px}
+#transcript .asked{margin:6px 0 18px 12%;padding:12px 16px;background:var(--bg);border-left:3px solid var(--accent);white-space:pre-wrap}
+#transcript .answer{white-space:pre-wrap}
+#transcript .answer table{white-space:normal;font-size:14px;min-width:0}
+#transcript .answer td,#transcript .answer th{white-space:normal;text-align:left;padding:8px}
+#transcript button{display:block;border:1px solid var(--line);text-align:left;margin:10px 0;width:100%}
+#transcript .source{border-width:1px 0;margin:16px 0 24px}
+#composer{border-top:1px solid var(--line)}
+#question{display:block;resize:vertical;max-height:18dvh;margin:6px 0 10px}
+#notice{color:var(--muted);font-size:14px}
+#doc h3:focus{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-height:620px){#assistant[open]{display:block;overflow:auto}#transcript{max-height:52vh}}
+@media(max-width:480px){.chatTop,#composer,#transcript{padding:10px 14px}#assistant .row{gap:4px}#modelState{font-size:12px}}
+#transcript .source{border-top:1px solid var(--line);padding-top:12px;display:flex;gap:6px;flex-wrap:wrap}
+#transcript .source small{width:100%}
+#transcript .source button{margin:2px 0;width:auto}
+
+#transcript{overflow-anchor:none}
+.exportCard h3{margin:4px 0}
+.exportRows,#taskEvents{max-height:24dvh;overflow:auto;border-block:1px solid var(--line);margin:10px 0}
+#transcript .exportRows table{width:100%;min-width:0;font-size:14px;white-space:normal}
+#transcript .exportRows :is(th,td){padding:8px 5px;text-align:right;white-space:nowrap}
+#transcript .exportRows :is(th,td):first-child{text-align:left;white-space:normal}
+.exportRows th{position:sticky;top:0;background:var(--bg)}
+.exportRows small,#taskEvents small{display:block;font-size:12px}
+#transcript .exportCard button{text-align:center}
+#assistant #transcript .exportCard button:first-of-type{background:var(--accent);color:var(--panel)}
+#taskLog summary{font-size:14px;cursor:pointer;min-height:32px;color:var(--accent)}
+#taskEvents>div{padding:8px;border-bottom:1px solid var(--line);font-size:14px}
